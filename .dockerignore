@@ -1,0 +1,6 @@
+.git
+.gitignore
+Dockerfile
+.dockerignore
+README.md
+assets/projects/_generate_mockups.py
