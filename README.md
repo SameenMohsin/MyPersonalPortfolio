@@ -68,7 +68,7 @@ GitHub asks for your username and a Personal Access Token as the password. Never
 1. Open the repository on GitHub, then Settings, then Pages.
 2. Under Build and deployment, set Source to "Deploy from a branch".
 3. Choose branch `main` and folder `/ (root)`, then Save.
-4. Wait one to two minutes. The site appears at https://sameenmohsin.github.io/SameenPortfolio/
+4. Wait one to two minutes. The site appears at (https://sameenmohsin.github.io/MyPersonalPortfolio/)
 5. Test navigation links, project links and the mobile layout.
 
 Docker deployment and GitHub Pages deployment are independent; both use the same files.
